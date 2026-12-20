@@ -12,7 +12,7 @@ Critères utilisés pour évaluer les prototypes, dérivés des objectifs pédag
 
 ## Observations
 
-### Prototype 1 (`prototype1_fig2.png`)
+### Prototype 1 (`prototype1_fig2.png`) – trois sessions de test
 
 - **C1** : énoncés simples, adaptés au niveau A1.
 - **C2** : images sans rapport avec les situations (café illustré par un chemin forestier, marché par un paysage de montagne, « faire connaissance » par un ciel d'orage).
@@ -26,4 +26,4 @@ Critères utilisés pour évaluer les prototypes, dérivés des objectifs pédag
 - **C3** : le feedback respecte le format « Feedback A1: ».
 - **C4** : le personnage se présente comme « le serveur » et emploie le vouvoiement. Le message d'ouverture (« Qu'est-ce que je vous sers ? ») est écrit dans `constants.ts` ; la réplique suivante (« Qu'est-ce que vous voulez ? ») est générée par le modèle, dont l'instruction (`server.ts`) ne contient pas de règle de tutoiement.
 - **C5** : l'icône de téléchargement a disparu.
-- Le second prototype n'a pas encore fait l'objet d'une évaluation systématique.
+- Le second prototype a fait l'objet de trois sessions de test ; un seul échange est présenté dans l'article (Fig. 3).

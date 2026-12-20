@@ -48,10 +48,10 @@ Le dossier `recherche/prompts/versions_de_travail/` contient deux versions de tr
 
 ## Chronologie et modèles
 
-- **Premier prototype** : généré dans Google AI Studio le 30 septembre 2025 et testé avec le modèle Gemini 2.5 Flash (trois sessions de test). Son code n'est pas disponible.
-- **Second prototype** : généré le 7 octobre 2025 et testé avec le modèle Gemini 2.5 Flash, avec les paramètres par défaut.
+- **Premier prototype** : généré dans Google AI Studio le 29 septembre 2025 et testé avec le modèle Gemini 2.5 Flash (trois sessions de test). Son code n'est pas disponible.
+- **Second prototype** : généré le 16 octobre 2025 et testé avec le modèle Gemini 2.5 Flash, avec les paramètres par défaut (trois sessions de test).
 - **Mise à jour du code** : depuis, Google AI Studio a mis à jour le code du second prototype déposé ici. `server.ts` appelle désormais successivement les modèles `gemini-3.8-flash`, `gemini-3.1-flash-lite` et `gemini-flash-latest` (si un appel échoue, le modèle suivant est essayé). L'instruction, les scénarios et l'interface sont restés inchangés.
-- **Descripteurs du CECR** : l'identification systématique des descripteurs A1 avec Qwen3.7-Plus, puis leur vérification manuelle, ont été réalisées en 2026, après la génération des prototypes, pour confronter a posteriori les situations retenues aux descripteurs du niveau A1.
+- **Descripteurs du CECR** : l'identification systématique des descripteurs A1 avec Qwen3.7-Plus a été réalisée en juillet 2026, après la génération des prototypes, pour confronter a posteriori les situations retenues aux descripteurs du niveau A1 ; elle a ensuite été vérifiée manuellement.
 
 ## Exécuter l'application
 
