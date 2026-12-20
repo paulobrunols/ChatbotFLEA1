@@ -46,9 +46,12 @@ Quelques caractéristiques à noter :
 
 Le dossier `recherche/prompts/versions_de_travail/` contient deux versions de travail de cette instruction (avec une règle de tutoiement et une variable `promptContext_fr`), qui ne correspondent pas au code du prototype testé.
 
-## Modèle
+## Chronologie et modèles
 
-`server.ts` appelle successivement les modèles `gemini-3.8-flash`, `gemini-3.1-flash-lite` et `gemini-flash-latest` : si un appel échoue, le modèle suivant est essayé. Aucun paramètre de génération (température, etc.) n'est défini, ce sont donc les valeurs par défaut de l'API qui s'appliquent.
+- **Premier prototype** : généré dans Google AI Studio le 30 septembre 2025 et testé avec le modèle Gemini 2.5 Flash (trois sessions de test). Son code n'est pas disponible.
+- **Second prototype** : généré le 7 octobre 2025 et testé avec le modèle Gemini 2.5 Flash, avec les paramètres par défaut.
+- **Mise à jour du code** : depuis, Google AI Studio a mis à jour le code du second prototype déposé ici. `server.ts` appelle désormais successivement les modèles `gemini-3.8-flash`, `gemini-3.1-flash-lite` et `gemini-flash-latest` (si un appel échoue, le modèle suivant est essayé). L'instruction, les scénarios et l'interface sont restés inchangés.
+- **Descripteurs du CECR** : l'identification systématique des descripteurs A1 avec Qwen3.7-Plus, puis leur vérification manuelle, ont été réalisées en 2026, après la génération des prototypes, pour confronter a posteriori les situations retenues aux descripteurs du niveau A1.
 
 ## Exécuter l'application
 
