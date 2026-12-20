@@ -26,8 +26,7 @@ Le dispositif a été conçu selon le modèle de recherche-développement de Gui
 | Fichier | Contenu |
 |---|---|
 | `prompts/prompt_prototype1.txt` | Prompt de génération de l'application du premier prototype (Tab. 2 de l'article) |
-| `prompts/instruction_systeme_generee.txt` | Instruction système du second prototype telle que générée par Google AI Studio |
-| `prompts/instruction_systeme_finale.txt` | Version réécrite et structurée de l'instruction, présentée dans l'article (Tab. 3) |
+| `prompts/versions_de_travail/` | Deux versions de travail de l'instruction du second prototype, différentes de celle du prototype testé (voir ci-dessous) |
 | `scenarios/scenarios.json` | Situations de communication des deux prototypes |
 | `cecr/descripteurs_A1.csv` | Les 30 descripteurs A1 du CECR retenus (numéro, échelle, catégorie de situation) |
 | `evaluation/grille_C1-C5.md` | Critères de l'évaluation intermédiaire et observations |
@@ -35,15 +34,17 @@ Le dispositif a été conçu selon le modèle de recherche-développement de Gui
 
 Le code du premier prototype n'est pas disponible ; seuls son prompt et sa capture d'écran sont fournis.
 
-## Différences entre le code et l'instruction présentée dans l'article
+## Instruction envoyée au modèle
 
-L'instruction réellement envoyée au modèle est celle qui est écrite dans `server.ts`. Elle diffère de la version présentée dans l'article (`recherche/prompts/instruction_systeme_finale.txt`) :
+L'instruction réellement envoyée au modèle par le second prototype est celle qui est écrite dans `server.ts` ; c'est elle qui est reproduite dans l'article (Tab. 3). À chaque message de l'apprenant, le serveur l'assemble à partir d'un gabarit qui insère le titre et la description de la situation, l'historique de la conversation et le dernier message de l'apprenant.
 
-- elle commence par « Vous êtes Professeur Gustave » et ne contient pas la règle « NE JAMAIS utiliser de vouvoiement » ;
-- elle n'utilise pas la variable `${scenario.promptContext_fr}`, qui n'est pas définie dans `constants.ts` ;
-- elle ne contient pas la consigne « Utilise un vocabulaire de base et des phrases courtes ».
+Quelques caractéristiques à noter :
 
-Par ailleurs, les messages d'ouverture des situations sont écrits directement dans `constants.ts` et emploient le vouvoiement (par exemple : « Qu'est-ce que je vous sers ? ») : ils ne sont pas générés par le modèle.
+- l'instruction ne fixe pas de règle de registre (tutoiement ou vouvoiement) ;
+- les messages d'ouverture des situations sont écrits directement dans `constants.ts` et emploient le vouvoiement (par exemple : « Qu'est-ce que je vous sers ? ») : ils ne sont pas générés par le modèle ;
+- le serveur repère la mention « Feedback A1: » pour séparer la réponse du retour, et prévoit un traitement de secours lorsqu'elle est absente.
+
+Le dossier `recherche/prompts/versions_de_travail/` contient deux versions de travail de cette instruction (avec une règle de tutoiement et une variable `promptContext_fr`), qui ne correspondent pas au code du prototype testé.
 
 ## Modèle
 
