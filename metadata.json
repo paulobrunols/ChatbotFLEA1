@@ -1,0 +1,8 @@
+{
+  "name": "French Tutor AI",
+  "description": "An interactive role-playing game where you can practice your beginner-level French with an AI tutor named Professeur Gustave. Choose a scenario and start chatting!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
