@@ -12,7 +12,7 @@ Critères utilisés pour évaluer les prototypes, dérivés des objectifs pédag
 
 ## Observations
 
-### Prototype 1 (`prototype1_fig2.png`) – trois sessions de test
+### Prototype 1 (`prototype1_fig2.png`) – une session de test
 
 - **C1** : énoncés simples, adaptés au niveau A1.
 - **C2** : images sans rapport avec les situations (café illustré par un chemin forestier, marché par un paysage de montagne, « faire connaissance » par un ciel d'orage).
@@ -20,10 +20,10 @@ Critères utilisés pour évaluer les prototypes, dérivés des objectifs pédag
 - **C4** : aucun contenu stéréotypé observé, mais aucune instruction préventive dans le prompt.
 - **C5** : choix de situation et téléchargement de la conversation présents.
 
-### Prototype 2 (`prototype2_fig3.png`)
+### Prototype 2 (`prototype2_fig3.png`) – une session de test
 
 - **C2** : images remplacées par des émojis lors de la reconstruction de l'application (et non par une contrainte du prompt).
 - **C3** : le feedback respecte le format « Feedback A1: ».
-- **C4** : le personnage se présente comme « le serveur » et emploie le vouvoiement. Le message d'ouverture (« Qu'est-ce que je vous sers ? ») est écrit dans `constants.ts` ; la réplique suivante (« Qu'est-ce que vous voulez ? ») est générée par le modèle, dont l'instruction (`server.ts`) ne contient pas de règle de tutoiement.
+- **C4** : le personnage se présente comme « le serveur » et emploie le vouvoiement. Le message d'ouverture (« Qu'est-ce que je vous sers ? ») est écrit dans le code ; la réplique suivante (« Qu'est-ce que vous voulez ? ») est générée par le modèle, malgré la règle « NE JAMAIS utiliser de vouvoiement » du prompt (Tab. 3).
 - **C5** : l'icône de téléchargement a disparu.
-- Le second prototype a fait l'objet de trois sessions de test ; un seul échange est présenté dans l'article (Fig. 3).
+- Un seul échange est présenté dans l'article (Fig. 3).
